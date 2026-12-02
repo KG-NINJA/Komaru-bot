@@ -1,62 +1,62 @@
-=== こまる相談 ニュースフィード (2026-12-01 08:06) ===
-
-- 【窓口集約・執務環境】相談窓口を明るく開放的に改修、担当職員も区民満足度の向上を実感 - 自治体通信Online
-  https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZZ1oza3Fza0R2WlRrRXpUSkc0c3M2WHFmMDBPc0xicERWM3A4T2VJNjdCRGpxbDVyU0pIYl9DVWVvSmNuT0VJNEhDeTV4c0FPLTgtbDVFVURucFdtSlNYb3ln?oc=5
-
-- 12月は納税推進強化月間（休日納税相談を実施します） - 北海道北広島市
-  https://news.google.com/rss/articles/CBMie0FVX3lxTFBIMEpaMU1WcHVlR3Y2R3lwNThBX05Sb1J5ZVpBSUQ4dHZtaE9Xd3haNm1idjNSYl9rbDZYZDg1NVRRQ0RpbGk0eXpSS3J0cmZYYXI2MUFTSENFNG9iajNVd0JaTFZhYTVQRE5TZ0hjY2xvUFd2Y3djbGFlbw?oc=5
-
-- ねんきんネット出張相談会のお知らせ - 石垣市
-  https://news.google.com/rss/articles/CBMidEFVX3lxTE9yQ1E4MWpTM0xrckR5XzgwTFF3c1RkTUxIR1R4b1Q3YWl3T3BPdDUyU2V1SmJiOUx6MGdqZU5vaHlsVmxrXzVCaHpDMWRZVHJERHdpMmtBVkg2X2lyaV82d1ZRQnJfeFdaN2R3aVE5aDJpWkpH?oc=5
-
-- 令和7年度 移住検討者向け説明・相談会 第1回 「ぶっちゃけどうなの！？京都市のエリア事情 PART 5 ～太秦・北山編～」 - 京都市
-  https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvc09jNzVfWmx4aXJPYmtYMWVfb1R3X01lMDlLcTB3WnlQR0I3alpVSkxIUGZ3aXl0bWM0a0ppSUJ6YmNOcGxMZU95eENWdFpzNnRBelJ4a0dTRnNMc3RXLXpqUTk?oc=5
-
-- 滋賀で一緒に保育しよ！保育のしごと相談会 - 滋賀県
-  https://news.google.com/rss/articles/CBMiakFVX3lxTE5aRHpGQ2ZBdmdDb2R0YUhWV0RPMVdOdWpaeHNrOTNEUFVlc0h6aTdaOEFWbi1sa05ybkk2ODRtWWFGdno5MlVGbVBJMHNhdTU1ajFtMS1ockJIRU5rb2ppVHZ5cEFpblpjMWc?oc=5
-
-- 生活保護引き下げの追加給付 全国で無料電話相談会 - NHKニュース
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zd2R2Z1VPenl5S0tPUW9RRlhOSTV2LTdkdmJ6LUlvSllVeWxzN0hSUnZCb04zRDI3QUQyMndVVnBxU01HTWpRaWtyNS1oQmZGU1A2SmtldlFZX0g4bU9r?oc=5
-
-- 第二ブロックが無料不動産相談会を開催。昨年の盛況を受け、相談体制をさらに充実 - 東京都宅建協会
-  https://news.google.com/rss/articles/CBMiXkFVX3lxTE16eEw4bmdHVklFSmdKaGRtU3Fzd0EwdlVyY0lRWVJMRDZLdEllX2MwN2JuZC1TRlZNNF9qQndCbTlmTEwxa0paWXNRX0tJdldhbi15enJOc0RPMTk2Vmc?oc=5
-
-- 地域のこどもを応援する企業を募集します - 前橋市
-  https://news.google.com/rss/articles/CBMihgFBVV95cUxNaU9zdkpQa2ZLSm42dkZXdkRkVHZjRUIzLUtEX19zWUFGZVJ6Vm9CVmU0MWpqb0cxck9RdVo1d1d0RW1kNVdJMFA1SDg0NjBYX3M4NDZ3UDNaM196bzdpbHhuaFItTzlobEFmT1NuMlpINktrSU9kdVNaY0wtd09tc09faXV5UQ?oc=5
-
-- スマホ相談、他社サービス利用者も無料…イオンが店舗に窓口 - ニュースイッチ by 日刊工業新聞社
-  https://news.google.com/rss/articles/CBMiQkFVX3lxTE9RUDQ5cXh4XzN1ZmtmUmZXM2p1YnlHN2prcmJBXzZfZTBjSjV3c1hiUDQ2OFh0Sm5QS2w2UEl5b21fZw?oc=5
-
-- ＩＢＪ[6071]：株式会社 IBJ（結婚相談所事業）2026年11月KPIについて 2026年12月1日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
-  https://news.google.com/rss/articles/CBMizAFBVV95cUxQeF9zNFlDdzlBckc1WlBkQ2lsTURjejM0em9XdDJfeTZaZHRmVWpfRmlGWkI3MGd3Nm92emNfalA0NVp0bDgyY1gybXhwVVBfVUxkcXMyYjktTGZxT0NxelU1Rzlwblp3cFkxeHJET1dVaDRqWk1kMUtIU2NRN29DTW91MTNsQXI3RnhNeDFMby1yejdCSUxvbXBVZm5teTY5SFgxYl9HNkhFb0F4eERYdXVKRENtcUoyRVR0a2FaNld4RU04Q29UaEFpZ3E?oc=5
-
-- 7月の熊本地震で相談、330件 消費者庁、住宅修理の高額請求も（共同通信） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE4yT0hKVFVySFdEd0M3TFhST21vaHR0MHcyTzZVWE9WdDNITUVURFJlUFJzSGdrX0FGTnZpQTctc0xwX3lTdDctUTBoeDhXREl5b3JKZmU1bWdsaWR0SF9HNjZFRnlUcFlnejVuRmZzSjNZaHBHSldtTmZRYUwweWs?oc=5
-
-- 山形県、県内11市町村が参加する移住相談会を東京・有楽町で開催、12/19｜ふるさと住民制度・実践ガイド【公式】 - トラベルボイス
-  https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwM0NfMDFVUWUyemVPYlJyR1FNNWthUmFEbWE2V2o3b1l0cUFvblU3cTFFUUh6N2pXcDNpb3B0UU1XLVR0SUFqWmswcU1tTTFSUWVmRzhhQWlWT2JvSUZhc3JB?oc=5
-
-- サイバー攻撃対策、警察に法人専用の相談・通報窓口を開設 専用ダイヤルに電話→警察官が対応・必要な場合は現場で端末など確認 | 高知のニュース・天気｜KUTV NEWS | KUTVテレビ高知 - TBS NEWS DIG
-  https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRTWZwNk9KOGFOMnhIX09KR0RWTlNhN0VpTFpMcnZYSkJjcHkzWXJQQ2gzRHBoRTJ6enplQ0Q4OTQtYXBfT2M5d3k0R2lhVVNqUm95VFpsYWJnZWM?oc=5
+=== こまる相談 ニュースフィード (2026-12-02 06:18) ===
 
 - 大阪司法書士会「年末お困りごと相談会」（無料電話相談）のご案内 - 茨木市
   https://news.google.com/rss/articles/CBMihwFBVV95cUxOb2s5R3RacDFiZFB4ek03X0NkTFZyYTlVc2dWY2Vfak1yRm5JaV9MZFBPTzVmbUIzN2NZa1JEWHVJcnhqTVQxaFNseEFhYklKR2gxWWEzaGRLYmlYdVpxcS1sRGlyUEwtaFlLMGpVbkdJeTB2Y0xQZjBtakt6bURHZ3Y4Q0IzdzQ?oc=5
 
-- 第4回北広島市住まいの相談会を開催します - 北海道北広島市
-  https://news.google.com/rss/articles/CBMie0FVX3lxTE03NHF5SXl0NXZyUTdLenhzaE9neUUxM2kwVmNqRTFfSU8zUkZUU200YnZwUDRvMmh2US1kOHU5bEh6ZjhEcDQxMzJ6QnZYd3J5Nk5IclhsRXhhMDRFWGszV3lrWTZQaFhnRkt5dGtTMXZvUm1nb2cxYTVRbw?oc=5
+- 千葉の女性殺害、事件前に県警に相談 元交際相手の容疑者に口頭指導 [千葉県] - 朝日新聞
+  https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2VFItc1J0RGludUtsSzFzSW9VOWJiNDRKcTFod19HLUdQS3E1cEh3elNfV0VwZTlkRmU1ckFvbENTaFR2ckJLWExBcG9jRzkwZGpHdFpybWNNZW43bHQ1NExnczB2dXc?oc=5
 
-- 令和7年度 移住検討者向け説明・相談会 第2回 「ぶっちゃけどうなの！？京都市の教育事情」 - 京都市
-  https://news.google.com/rss/articles/CBMiZEFVX3lxTE5meVgwWVZTblhnNl9NN0lSbm5TbEVUTGZkTVVIU2dGT0N6c0RVZERDVFg1UlFlQ2hPMC0xWF9EOU8tVDJBNHJvdW9MZ0dNT0E3OGFMVWhaVkZPZFhoeEpfelBKZDU?oc=5
+- 『テレフォン人生相談』パーソナリティーの社会学者・加藤諦三さんが死去 88歳 54年間担当…ニッポン放送が追悼（ENCOUNT） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1EcDVZVUtmUTlNeTNBQ245MEF0dU91Nmhkd3JSTjY2VmhQdWlMWmg1bXZUUm41U2djWVdOLVNGWEZTUl93cU11QUFtV25PRjRza2kwNnpqSXFSUzU0UVpZYk1CV095N1Vnakpnd3o5MWZtVjQzRFNKUDhCNEpIS0U?oc=5
 
-- ハウテレビジョン[7064]：いつも読んでいるあの人に、匿名で声の相談 累計1,300万件の質問が届いたmond、12月1日「通話相談」開始 2026年12月1日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞
-  https://news.google.com/rss/articles/CBMizAFBVV95cUxOYjNSY0JMUHgxM01GSWgzQnpvZnYxR0w5cWY5ZHRPR3FxUGNmRmRPQXliWGFYQ2JFWmk4V05FanYtWl9xbE93aWhYYmFISlg4ZGFkdnpROTh3cEkzdW5Bem02WkZ0U3JuWEhpOGhMb2lRd2hEWjhxSUpiOXJGU2p1MFJEZ2tDczE0MG1WcFJfUEhjdG85NUlKMm53VE1UdEV0akV1bERVaGVaN2N6Vy1fVS1PN2lTRTRvdDhNenpJQTh4NFltNms2ZlZsRFY?oc=5
+- フィッシング詐欺に関する注意喚起 - 熊本市公式サイト
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OSDFZbzJiWnR2UVI2dXJRQi1VU092bDM0SzRkS2dVNU5YTVBlOHI4Zjdwd1cybXVQZzdEZWhJa0NKQzJLUjlpekctU1Y2ZnFMeHBkMW1mQ0tZUmE2V2tCM09R?oc=5
 
-- 生田斗真、お悩み相談に「“自分らしさ”というところで迷ったら、大変そうな方に行くこと」＜ビリーと魔法のはじまり＞ - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE14TUtFVGVQdGZJeldZUThHLXFwYVU3Vy1qb2twSU0xVXhzOXctUERVQURTa2hacDRzbGY1SGZMV2o1dmZYVTY4MjlmbTZndmZmSlN4MkVjazkyQk9BU2dpNS10Wk5TSDkzWk1NcDBveXR2bjgxa25kM2FOYWpBbTg?oc=5
+- アルティウスリンク、カスハラ対策相談窓口サービスを開始 - 電波タイムズ
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwc2VwVlh6X2FuWWZfdEQ3NHZ2SVFrUVJoVEVfWHhXYUlMQklkTWZIY0Qwcm5ZOHVDTWZRZkFiVFJ5Z2d5R25rSDNUYWU2T21yQ1lXV29naklMNFJ1djhpT2V5cEZFdw?oc=5
 
-- “子供の発達相談ダイヤル”活用呼びかけ 山梨県教委 - NHKニュース
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jTDZ6WmlYTjRtekJncHp1ZFJYXzZoNDdFUVZMQTdITHVnNXNwWUctYnczeVdrZk1lbEhxUFZ2N2hpQnhnYWtzM3BjLVdELU44dVkzcjhyaTlOUlBWVk9v?oc=5
+- 千葉市アパート女性殺害事件 交際めぐり警察に相談（2026年12月1日掲載） - 日テレNEWS NNN
+  https://news.google.com/rss/articles/CBMifEFVX3lxTE41cm42WnhzMXcxR3plbXl3TEVfMDl2TXUzTEotczZ1eC03U2h1MGRRSlZJMU1uNjRrUFg5ZkJWVTFQRS1uWEpUaGJzVVFIVVVDcV9yalkwQnBsQ3JwRDBtaXhQbFVwOXlYbWxVT0UwUV9lT3NaMDNRN2NiOTc?oc=5
 
-- AIとファッション消費、約3人に1人が相談相手として活用。約15％は「AIだけで購入決定」の経験あり - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE5vOXUxMWduUEVJZHZGcDAyNWJWamtWYi01MmVrUGoySzRKR0paN05MTFVkZV9QNlAzVGdaQzJpVEcxSFdvaERNNzlfOGJLSUxmamhUN3E3M2VLdTJadkEwX0FKOGVSOXdIWUZHcDZsRWF4RS0wSl9XYzl2YTF6M0E?oc=5
+- 【相談シリーズ②】新宿区の民泊・旅館業の相談と条例改正案 - 選挙ドットコム
+  https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iaXU3dl9TWEZQU0hob1NJSUVqYlBpTjFwTHRhaHVuUkVSbjh5QUk5VTlpRFpFX3lKM3dIME1fblNuMklzWHViZWpZUWZVZDJPYkdrT0llVU9DTFRhUHc?oc=5
+
+- 【輪生相談】ドーピング検査の取り組みについて - J SPORTSコラム＆ニュース
+  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KLWNsa1pON1JRTVlGdWNiQ0REN1RMREIyN1RFajVFTXhzOXRzV2FxWVJTOTQ4UkoxNGMxVm1xTjdKcy1TOE83aEgycmZFMlVrRHBxUzkxdE1ZblVGUVVhenRJczdxeE0?oc=5
+
+- 熊本地震巡り相談330件、消費者庁に 住宅修理で高額請求トラブル - 日本経済新聞
+  https://news.google.com/rss/articles/CBMibEFVX3lxTE1lOTRKQnV6VkVNNXN4a2NBbm0xbjc2WXdDeUFTcUt6OElDTVNvQ3ZqUmZVLUdDVlVLelJpbTFlbjI3Wm5mV0V3YjJEdERwY0dFYUExVHNiYTBzUHBHS3NGcjM2dWdLNGNtVjFXNQ?oc=5
+
+- 「何から始めればいいのか」気候変動対策の視点で"脱炭素経営”の手法を学ぶ 県内外の企業が太陽光発電や蓄電池の活用など相談 福井 - 福井テレビ
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SRXhkZWYxSmFTRGhYMmJBSVFVZmhwMkprN3V0NHI4bEVyb0lpeXdIRjlQZ19nbmxRZlRaMEpkOWRxejNobC1OX1pvMmV5dnhsYWhIMVIxUzBkOG1QaXZHZ204R21mN1Yx?oc=5
+
+- ZOZOTOWN、商品選びを生成AIに相談できる新機能 購入者レビューの要約や類似商品の検索も - 株式会社インプレス
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SSVBzQjdvMUpTNUNXemxCa24zY2hvVDMxRU84RW5BTFY2VU4tVzdXYno4Vk5YUjY4cmMwZ1h6YXY0Nm1CTEdodFowc25OMUVFZFZTTjcyaVhSangtU2c1Szc4WQ?oc=5
+
+- 事件前に女性から警察に相談 “元交際相手から執拗に連絡が…” - HOME広島ホームテレビ
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIWjM2NDkycmlhS1JuTWdCNUFKWUlBWUszR2ZvRGZSbThSOHFfY3VkOVAwYl9XZWdNTmdmZWJhTk11UGlELV9XX1hlZXF6SkFDaTFNTGw0dGZFYlA3dktGRk1zaHc2by1i?oc=5
+
+- 事件前に女性から警察に相談 “元交際相手から執拗に連絡が…” - テレ朝NEWS
+  https://news.google.com/rss/articles/CBMickFVX3lxTE9oaGxydkxrbW1tc29nWDRJYVl3Mm1HMkZpS1UzWlBZRUtROUo1SE1VV2x3blk1bVp5WlFXTmJPYWY5dHcwTnFzOWUwdFpBY290dFlFem43SnZkZFB3bThYVW5ITVNVMkNuNmlGM2dBVmVsdw?oc=5
+
+- アクセンチュアに「データ削除」の相談が急増、立ちはだかる証跡と保管義務の壁 - EnterpriseZine
+  https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWOWxRRXY4NC1FTl9JVmFmV0c2dDhrSm9kbEwtLVlxbVpKellSdjMzR3FkRkV0MjZvWGEtbENFYmJWT3J0cll0LVE4YXNVYmhTc3RLVFZDN2I5QQ?oc=5
+
+- ねんきんネット出張相談会のお知らせ - 石垣市
+  https://news.google.com/rss/articles/CBMidEFVX3lxTE9yQ1E4MWpTM0xrckR5XzgwTFF3c1RkTUxIR1R4b1Q3YWl3T3BPdDUyU2V1SmJiOUx6MGdqZU5vaHlsVmxrXzVCaHpDMWRZVHJERHdpMmtBVkg2X2lyaV82d1ZRQnJfeFdaN2R3aVE5aDJpWkpH?oc=5
+
+- Googleで上位の結婚相談所は、AIにも選ばれやすい。それでも、AIの推薦の7〜8割は上位の外から AIとGoogle検索を65地域で照合 - valuepress
+  https://news.google.com/rss/articles/CBMiW0FVX3lxTE15ZVphX2NlM2NMckJKTGt1VHo0X21rdDlSYmR6blhBMkJLREVRRXhTU1FqTGwtenl6UWsxR0hKVVFzVG9YY0FBUzNWQjBmb0FqTjh2Rnl0M0tiWnc?oc=5
+
+- 『テレフォン人生相談』加藤諦三さん死去 ニッポン放送が伝える【報告全文】（オリコン） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE9YZ0lxQjJXWldIa2pIVlFrTjBfb2JFdEpwNGhlUHB2LUdzYTVlRS1rLW9UTHVqVHlFbWhuZnRfbGtTenM1OEhiRVh1ZW1CQWtnQldBbWc2bjZIRmxKSEF6RkhMai15cDhtNG9fWUlzelphdHY3RmNULUQwbV9hSkU?oc=5
+
+- ROIROM・浜川路己、“アイドルらしからぬ悩み”を告白！20歳で髪に違和感「実は祖父も父も…」 - テレ朝POST
+  https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRRi0zRzE4NGpyejdvTmExbU53OWUtMUNQcGk3U2tLd01jRHlBU3NVZlE3LWppVmF0dERnN2lMMXBwdXU5eWFLWXpCWng3WEk0dHfSAVdBVV95cUxNZkh1NXFmMFM3OEFVckg5WUxWWkR6cGRQWXBTaXFJM204YmViYnJXWmdfUW5oSXZ2ajVEU0pUT3dtaUV5aF9RVFhYelRJbzlLS0dkdnVHTVE?oc=5
+
+- 基本お任せで長さを相談した女性が、ロングから顔まわりに動きのあるセミロングにチェンジ（LIMO） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE5OcWEtVE5FSFRYMDJENUhTNlVabWtOZGpRR3RYN0NKNUFrTWY0S0REbGd1bkNnalJoU3hiRmFGZS1rWXFGVzZ2ZHdSQ2ZQcU1lYnlLQUs1Rno4bUNpbUdsSG5pRGIwazlmYzNWbmlDNVNqcGNlVnp1VjlKNHV2cWM?oc=5
+
+- 「資産運用どうすればいい？」「リスク怖い！」 お金にまつわる悩みにコンサルタントがアドバイス（ラジトピ ラジオ関西トピックス） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1wRFFFOUctMmNzLW5NUXV4dnUtdENUR1VCUWVtNWl3VU1jUDU2d3JxMTNJcHVuRGdrTUVrbXBhNEdCdVJrZW9UeXB6M1FmdDNEbEdGWlJDSTY5Sld4VmFHWUtOSm1IY2hYdjFRRzU5OHRGTzNiT3d5LUMzYWdOQVU?oc=5
 
