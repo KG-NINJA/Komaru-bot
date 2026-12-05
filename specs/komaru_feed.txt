@@ -1,10 +1,7 @@
-=== こまる相談 ニュースフィード (2026-12-05 12:56) ===
+=== こまる相談 ニュースフィード (2026-12-05 21:03) ===
 
 - 警察の相談窓口などのご案内 - 広島県公式ホームページ
   https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9raUJXSHJ6TkZFaHRsWDNhVzhKSnN6SVphcDQ3MDZxUXBWY2dMYWNDY25tTHprRTBETHlyeURwaEpEbDJMb1pxVkhkZFNnQnlKVUlzNHZrb0Fsa2hQbHJSY05OWmZaMXc?oc=5
-
-- 「夫よりもAIに相談する」が多数派に!? 調査で浮かび上がった、衝撃的すぎる令和の妻たちの“本音”（with online） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE1KeUx2Mjc0YkhKRGtoY2Q0N3VxcEMtOGhLSDVEWmctcnhsM3RwQ1VXWkdRdlBjLXVmcG9vdENjWEdfWHJrU1M2anJZMnVSLXR3b3ZXT3c1OGd3VDBYQ2RtNk14cTk5cHMycVNtZDNLNVRITDh3d3FUNUdyMDQzeTA?oc=5
 
 - 福山市子育て等の相談における有人チャット対応業務について - 福山市ホームページ
   https://news.google.com/rss/articles/CBMickFVX3lxTFBwbmhoblJTOXJVcG9BNHJWYm9IRTg4MU5xSTVfRlhpVzIyVFpkREF3Z3dHWjYyMnc3eDJ4M21zUXJJNUZyZkdDQVhCZnlxVGVGSDdvTUZsc3hxOTdkcWtzT21SX3djTmc4bnlWMnhyLTc5UQ?oc=5
@@ -12,26 +9,41 @@
 - 事業者向け相談窓口「いばらき経営サポートデスク」を開設しています - 茨木市
   https://news.google.com/rss/articles/CBMijAFBVV95cUxONVMzdnZYRUtKbmJhdmxwNzFEbEg0MlN1TllFcHFKTE44ejV2X3F2QmpDbEJiMkc5QnFTdEdLWUdtNi1wZDR4MlFiVTNEckd1ZzRseHFtc3VKcW51a3BJYUNpNjlVb2RKck9lMVRTSlZQX0kxWmFqX2JUclF6QUVjUU9qVEJiejU1dURXQQ?oc=5
 
+- 離婚を決める前から相談できる場所を。徳島から四国へ、悩む人の未来を支えたい - CAMPFIRE (キャンプファイヤー)
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KTVFveVZfS0FoZENfQ0g0anQ3QUxuNUU5QlcxakZudGQ4REpBbWx1M1hYNGdicnlGNGtmdEpFU3J4TFU3N1pUWVM1QkxKX05zendj?oc=5
+
+- 合同就農相談会「あいち就農フェア」を開催します ～県内各地域の就農支援機関に直接相談できます - 愛知県公式Webサイト
+  https://news.google.com/rss/articles/CBMibkFVX3lxTE5TY3lqOUdfOHA0WlMxOGZSVVFGSW1xQTBvdlZ0eUEzWnNyRXBqdVpmMGJtZDltQzNzWEJ6T2tXZVVDblE4cHJwTC1RU2d3UDlfVzd5ZTZ6TEViaUJZRUllMnc5a05zeDVrSzJtTXRn?oc=5
+
+- 【宇城市】被災者支援特別行政相談所｜お出かけ情報 - 熊本日日新聞社
+  https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BTFlrRzdhaEtQa1hLcWZVTmVJU25HQ2hWYXBhbGp3VHlDd0ZxaHhCTkFUNDZYMFk5VVA1R3JXWkk5TnhBd0d0X2Q0RQ?oc=5
+
+- 病院の仕事就職相談会 14日、オンライン参加も - 沖縄八重山日報
+  https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hOUd5Y1RzY1p0b0RQR2pHMThlWUJOei1ZUF80OFZrT1lpRmlYam1YSzBQT1RBQ3BkamJEa2lDRmx1bmRiSTBJMm9tMklhbHNGWGRrdFB1Nkw?oc=5
+
+- 「夫よりもAIに相談する」が多数派に!? 調査で浮かび上がった、衝撃的すぎる令和の妻たちの“本音”（with online） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1KeUx2Mjc0YkhKRGtoY2Q0N3VxcEMtOGhLSDVEWmctcnhsM3RwQ1VXWkdRdlBjLXVmcG9vdENjWEdfWHJrU1M2anJZMnVSLXR3b3ZXT3c1OGd3VDBYQ2RtNk14cTk5cHMycVNtZDNLNVRITDh3d3FUNUdyMDQzeTA?oc=5
+
+- 非正規公務員ホットライン 雇用不安やハラスメント 相談を きょう 0120・378・060 ／東京 - 毎日新聞
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTFBabGVDWG80VlRpX0JaUzQxc2h4cEFlb3hYVEJnNFVWYS1GNktZVTllbkw5RDAxZXJSblNFNFJPeUdHckxheGlOa0JZb3Z3YUZCWXF6aGlzaTY1MlVzbFlFSW8xV1JNazBo?oc=5
+
 - 高知県、暮らし相談や県内企業への就職・転職相談ができる暮らしフェアを東京・有楽町で開催、12/12 - トラベルボイス
   https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QTHVndjkwdTJvcnJWcTB4NEVZazVERkdYakRsbzB0eG96cXVtM2RuVUs3V1U1X0xZZWZDOVpzeWtGUHRWWElOakRQWGJ2ZlB6TlBuMExKbjAxaXZkZ01pZi13?oc=5
 
-- 人間関係、仕事、恋愛etc.お悩みに答えます！【40歳・田中みな実Q＆Aーメンタル編ー】 - VOCE
-  https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Yem1jLVBhVWtxUmxlbnJVRWFRcmFJSGVUM3l4dVZUZkRYeXZzQnRaUzRFd0hvSV9JUWJlSTRwTFV3S25Ga1E?oc=5
+- 無印良品 燕で薬の飲み合わせや備えを相談 16日に済生会が無料相談会 - ケンオー・ドットコム
+  https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZSUltOE1RNHFiRVpZWlJKcmJaYXpjTS03V2lfa21vTTRQelluT2duYlBCRHByY2lzVkVpb2J0S3dIUWpMbGZGZGJB?oc=5
 
 - 5.4億円の行政相談システム AI活用1時間で作成できたと問題提起 - テレ朝NEWS
   https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZdjkwWFZCNWRNVEVrc0g1ai14OFNrTEFJbFJSYklnQXdUVjVVT2hBU2I4S2V1UTVNOGtVSkVWWlBXZS11aHhEbms5TmRQNkxLQWYwcVRzLXhkcnF3ck5pT1JZRmtUNklvWVpKSFhyQThtOE0?oc=5
 
-- 第２回 悩み続けていた６年間 | 誰も知らなかった物語 | 志萱大輔 - ほぼ日
-  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16R2hiS3R2YmhEaV9SeUhWY2xnYXZHZkFqczBXRjBTSUNuSDJHMlIyWFhTdnJtQXQyM3FIRVRJNUExT0VWWWxDRUdqY0Vnb25SUUVwVGFSTmZZbGlBV2gwc3FUSFFDQWc?oc=5
+- 人間関係、仕事、恋愛etc.お悩みに答えます！【40歳・田中みな実Q＆Aーメンタル編ー】 - VOCE
+  https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Yem1jLVBhVWtxUmxlbnJVRWFRcmFJSGVUM3l4dVZUZkRYeXZzQnRaUzRFd0hvSV9JUWJlSTRwTFV3S25Ga1E?oc=5
 
-- みんなの「困った」を「安心」に変える！防災体験＆ワークショップ - 京都市男女共同参画センター ウィングス京都
-  https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zelJoTWl6UU1zMERzNl94aUtwZm91eXphQnlVN2hGOVhnaENSZi1UTVhodVpvVUVqUjdKM0sxLWtkeHJ5cUxqcGVoV0ZWbExGWEVJSXlJazZ1cWhCcjRjNw?oc=5
+- 働く前に知っておきたいサポートの話 - 東日新聞
+  https://news.google.com/rss/articles/CBMiXkFVX3lxTE81RVNocThDVUtpcDBSTGtjcTVyWUxTSEk0dGxtaHh0bjBjQ1VLUEszTkp1Xy04amJnWFFKNmZVT05vSllacmZSQjczUlJtbFlLekJxQmhJX3ozOFNVMXc?oc=5
 
-- 警察が法人専用の不正アクセス相談窓口を設置 - NHKニュース
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTE16WGZKTm9yeEdGa3JzSy1neGo5NEk2MlR4MXJxdmM4N1VhdWhHODVFSWZaOWJlbWJCeklFa0x6bXFyRTBFOGFNX1ZTMzZqS0RtdlRGTHRkZTBRbW1xaGdR?oc=5
-
-- 加藤諦三さん死去 「テレフォン人生相談」のラジオパーソナリティー - 朝日新聞
-  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02ZkJ5b281eVNrOGdra0RzMlJ2ZjE3TGxGejNPZGVmaFN6ZG1mX0t1RjJCWWhhdDltOUVQOURnSTByWEVyWnVyT2ZRUXE4aEVWZkJtU1drLUs5NmR0NF9uc18xWTQ1Unc?oc=5
+- 長時間の労働 無料電話相談 連合徳島、8・9日 - 徳島新聞デジタル
+  https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xZmZlSTd4UEE1SWZUTmNWSmFrMktENDdodm5JVDRzNXJUZlZEVXFrdkVoVWxaN25WaXRNV3dzSW00Z2VDZ203bHpOOXoxd1RzcTBLc2l3?oc=5
 
 - 北海道、AIチャットボットによる移住相談サービスの試用版を公開｜ふるさと住民制度・実践ガイド【公式】 - トラベルボイス
   https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tQVhCMFZqVmFCTFNGMk9YNmlldTdTMXdLbjlPbHZtMHFsX01LOTRHVzJ3eG8zTlE4RllWRjhJVEU2cllNMDhuc2xIMEhWMm9Tb1Z3UDZKQjBVUnpIZEZTUE1B?oc=5
@@ -39,24 +51,12 @@
 - 非正規公務員の労働相談、6日全国一斉に 年末の不安増で企画（毎日新聞） - Yahoo!ニュース
   https://news.google.com/rss/articles/CBMif0FVX3lxTE0ySzlmc3dYNWdpVm9rNmxGVjZtT1F4X0N2UHREaDc4ODBLZHFybXlEUVhOSFJ6RExhcmJNUWdBaHk0dk9GaktJckptczEyRUhTQ3NjMGw4by1Eb0hVZ204dm1NTE9aU3loVE9jaTA2N0hNUVVtWHNrUm9QUk5xaU0?oc=5
 
-- AI時代 困難抱える人の相談聞く側、どう対応する シンポで議論（朝日新聞） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE93V29WbGNobFF6QzZic2NtdVVoaDd6Vm1IRFg0anpROXhTckhtV2FUZFduOTRzMTJBeFBBNE5FMnVYMS1Qd2tSeFM3Mkk0V3Jmb2xIM3cyY1lJSWx1QnVzQmFzWDlza0hpVlRtRllTSlBmVEhET1FBRGUyZXlmUUk?oc=5
+- 『テレフォン人生相談』加藤諦三さん死去 ニッポン放送が伝える【報告全文】 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FVFlnS1puVXFicHhWT0VFaEp2UlQ0UjVpRE1yWUIzM2J0RXg0cTJnYVlEc0JrdXF3MVJlWGh5bTBBbUZEMkxsYkxBalRQTDFK?oc=5
 
 - サイバー攻撃の相談、ためらわず連絡を 新潟県警が法人専用窓口（朝日新聞） - Yahoo!ニュース
   https://news.google.com/rss/articles/CBMif0FVX3lxTE01NHc2eWZyX0pBTDlweG5fSnRNeUpScmtsTVhETEVkV3lhbTlRdE82ZWplMUNDR1hZM3ZtVkpLV0tmMEFjMFdrQ3I0bDJwa0JWU0xsX3VnejhWTVQ5bzZCcUk4cWg4a3BxZHJBU1VVRlR1NmV3UC1GSDNiYlY1a3M?oc=5
 
-- 「パパ活」にも手を染め、子どもは「児童相談所」に…「マンジャロ」転売逮捕の「ホス狂い・ゆきの」 都営住宅に住み、生活保護費でホスト店に通う“爛れた日常”（デイリー新潮） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE15bFk5SGNuZUt6T2lLZXA4aHdwV3ZJM280SzdsNDEtVXcya2QxbUpMZnpmeHAxQmFSOHhteDJOa3lxaExULWFtNDBlWGRJVFlXcjRDV1BiZlJyaWtVenhKdnJCd0ZHdk52d3VSNDZtNlY5OW90S0ZQbzJyZExhUUU?oc=5
-
-- 『テレフォン人生相談』加藤諦三さん死去 ニッポン放送が伝える【報告全文】 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FVFlnS1puVXFicHhWT0VFaEp2UlQ0UjVpRE1yWUIzM2J0RXg0cTJnYVlEc0JrdXF3MVJlWGh5bTBBbUZEMkxsYkxBalRQTDFK?oc=5
-
-- 【馬喰町駅突き落とし事件】パックン「なんで相談できないのか」指鳴らし訴えも「世間知らず」一部視聴者の反発（SmartFLASH） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTFBuWWIxWnd5dHR1MU5JaXN3aDRQckhZY1BNaWlEZ0ZtaEFaQ2tWeHdaRDM4TE85TVktejVpVC1tRy1LQ3RhZ1NlWTFIcnlEYm5lcmpiaHBqNmpMamI2NDZvTHROek1CUWZSdmNFMDVKZ2pUNVIwblBnQXJwU0lrajg?oc=5
-
-- 結ぶと形が決まらない悩みを、長さは大きく変えずに解決。胸下のロングが胸上のレイヤーミディアムに（LIMO） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE5acGJxUEVkWFk5c3NTQmkybGhrcHBxZVFWajlLSnliOEVZSkNmNHY1Q1JjLV8wS2liSDUzX1ZTb05ZaW9OeElrSGlYMkVSNzNCbng5Y3ptYXhZMlBNSnZmX2xGUEo2ZktadnpXOWIwN1hVVFQyb2lxOENjYlRfaXM?oc=5
-
-- 何度も生傷やあざが確認できていたのに…児童相談所さえ防げない｢悲惨な虐待死｣が繰り返される本当の理由 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE9GVzIzLVlTZ3RJa2haLWZEQXlhUnBRdXZ3aXp0MkVnRjlYTFNtRU5scTR1REhyVHQ3dGZpQWFYT3AwYXo4R056aXRfWjdBQTJkQWdkNDludjhqVFMzQkdlUzRGY1ZGOE1SSWNpQkJ6ZUExbkpReEpkS290SnRyczA?oc=5
+- AI時代 困難抱える人の相談聞く側、どう対応する シンポで議論（朝日新聞） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE93V29WbGNobFF6QzZic2NtdVVoaDd6Vm1IRFg0anpROXhTckhtV2FUZFduOTRzMTJBeFBBNE5FMnVYMS1Qd2tSeFM3Mkk0V3Jmb2xIM3cyY1lJSWx1QnVzQmFzWDlza0hpVlRtRllTSlBmVEhET1FBRGUyZXlmUUk?oc=5
 
