@@ -1,10 +1,19 @@
-=== こまる相談 ニュースフィード (2026-12-06 19:40) ===
+=== こまる相談 ニュースフィード (2026-12-07 01:36) ===
 
-- 警察の相談窓口などのご案内 - 広島県公式ホームページ
-  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9raUJXSHJ6TkZFaHRsWDNhVzhKSnN6SVphcDQ3MDZxUXBWY2dMYWNDY25tTHprRTBETHlyeURwaEpEbDJMb1pxVkhkZFNnQnlKVUlzNHZrb0Fsa2hQbHJSY05OWmZaMXc?oc=5
+- 【全労連速報】「雇い止め不安」がトップ（電話相談集計18：30時点） - 全国労働組合総連合（全労連）
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGSXlyMVh6WWx0MFpIY2lZUy1pX3FHYmJPem9QSmtRbktzVG5lU1A0OGtMTHVRbnhaRkswSnpha0J4UFlwRjl3TzVVRWYzMnpSR1VmMA?oc=5
+
+- 相談や支援制度の活用を～がん治療と仕事両立するには（愛知県がんセンター　本多和典薬物療法部医長）～ - 時事メディカル
+  https://news.google.com/rss/articles/CBMiTEFVX3lxTE45LU15RTRqdVB2emJISy1tb0ktMi1KQjFkYzVVOVAtTkViRXh5ckVlLWIzeGpJNFdNUnBrbHNuMnc5MjdDOG9vRkZHMTDSAVJBVV95cUxQc2V4Q194Nno3Zi1MZ1VJYThuTk5sTWhDOHYwTkhYZDVheWFGY0ItZ19BSmxVYUhmRE9IbTlhUHdpZHVkUGl3VmFrek1aVkJ3WUp3?oc=5
+
+- 「お客様は神様」の使い方、間違ってない？カスハラを相談した販売員が直面した、上司との温度差（ウォーカープラス） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE5IcHc3aG1pTXE4cEk4ODQydVFOMVo2YkR1TzU2b1ZFUVhYSXV5c3M3T1ItRXlJNVJNOHdoUURyNnJ1NjlVTDJNb1p1RkFxTHZ5d01xUGp4UDVDOUpOdldOS3lCeDNyUUVVY011Q01MUUt4NDhTaG10RzVpSFlBbFE?oc=5
 
 - 福岡県消費生活センター ホームページ - 福岡県庁ホームページ
   https://news.google.com/rss/articles/CBMia0FVX3lxTE5Jclk3RHlaRkdJRWlKZ0ZQWkpCQ2lJSW80R1VqV1NSUUdOUVJFMFE0TFVtb0ZHaGdhUDhmYmkwbnpNT0p4cVpIOTg4YnpBUmJmZlZxVUdOdE44ckRIYldGNG9LSWxlTlRLcEYw?oc=5
+
+- 警察の相談窓口などのご案内 - 広島県公式ホームページ
+  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9raUJXSHJ6TkZFaHRsWDNhVzhKSnN6SVphcDQ3MDZxUXBWY2dMYWNDY25tTHprRTBETHlyeURwaEpEbDJMb1pxVkhkZFNnQnlKVUlzNHZrb0Fsa2hQbHJSY05OWmZaMXc?oc=5
 
 - 福山市子育て等の相談における有人チャット対応業務について - 福山市ホームページ
   https://news.google.com/rss/articles/CBMickFVX3lxTFBwbmhoblJTOXJVcG9BNHJWYm9IRTg4MU5xSTVfRlhpVzIyVFpkREF3Z3dHWjYyMnc3eDJ4M21zUXJJNUZyZkdDQVhCZnlxVGVGSDdvTUZsc3hxOTdkcWtzT21SX3djTmc4bnlWMnhyLTc5UQ?oc=5
@@ -12,51 +21,42 @@
 - 【宇城市】被災者支援特別行政相談所｜お出かけ情報 - 熊本日日新聞社
   https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BTFlrRzdhaEtQa1hLcWZVTmVJU25HQ2hWYXBhbGp3VHlDd0ZxaHhCTkFUNDZYMFk5VVA1R3JXWkk5TnhBd0d0X2Q0RQ?oc=5
 
-- 「12.6非正規公務員労働相談ホットライン」のお電話が繋がらない方へのお知らせ - 全国労働組合総連合（全労連）
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RVWtQNnNUbFBscjlQZm5iSHF0ZTBTc0hpQ0RRNWVwLU1kNTVuQ3B1d0oxdzhFM3JkT1JudUEyaHVRUFl5QWs3X0VERGtzai1JeFFuNg?oc=5
-
 - 事業者向け相談窓口「いばらき経営サポートデスク」を開設しています - 茨木市
   https://news.google.com/rss/articles/CBMijAFBVV95cUxONVMzdnZYRUtKbmJhdmxwNzFEbEg0MlN1TllFcHFKTE44ejV2X3F2QmpDbEJiMkc5QnFTdEdLWUdtNi1wZDR4MlFiVTNEckd1ZzRseHFtc3VKcW51a3BJYUNpNjlVb2RKck9lMVRTSlZQX0kxWmFqX2JUclF6QUVjUU9qVEJiejU1dURXQQ?oc=5
 
 - 合同就農相談会「あいち就農フェア」を開催します ～県内各地域の就農支援機関に直接相談できます - 愛知県公式Webサイト
   https://news.google.com/rss/articles/CBMibkFVX3lxTE5TY3lqOUdfOHA0WlMxOGZSVVFGSW1xQTBvdlZ0eUEzWnNyRXBqdVpmMGJtZDltQzNzWEJ6T2tXZVVDblE4cHJwTC1RU2d3UDlfVzd5ZTZ6TEViaUJZRUllMnc5a05zeDVrSzJtTXRn?oc=5
 
-- 葬儀・相続など終活テーマに講座や相談会 北見でフェア開催 - 北海道新聞デジタル
-  https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ndUhuaVZPV2RKZWFnZUkxbnFlSEJMSEFyWWUxWGU4SU81bUgwTGY1VzJWdHo2enRNNUlVRTBMYUVDN1NLUnhCQVdEcGpTcFlFMkx6MC0xMWZDdw?oc=5
+- 行政相談の役割学ぶ 福島センター 郡山五中で出前授業 - 47NEWS
+  https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xLWdrNFlqQ3d0WDZuR0k4UDNILVhxZTBGY0xvSXozY0tPa3dxSjhXdXdsNkV3NWZZYlVsVXlpOEkybFdXeS1TOE11QQ?oc=5
 
-- 名古屋で初の若者向け年末支援「まるトコ食堂」 無料の弁当やスマホ充電で気軽に生活相談 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE1XZTEyQmp6c3V0OHBvR3ptNldwcTV0YmRYdG1EX2NIXzlDTTNRN08wQnhHX05vb05pSWdaRW5aN3pGZ0Y4MGc2ZG9UQnNPbktELVA3aHhESnBDMmdEazI0OE5FdkZmR1lKc09sSzYzQVI3cXlIa1ZPUEctYjc0bUE?oc=5
+- 行政相談の役割学ぶ 福島センター 郡山五中で出前授業 - 福島民報デジタル
+  https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BdVUyTUpzRGh6OTgxR0JmRUVoRml5LW16RzE1MHlYSG9TV3hkRFFnVTF5eE5leHZSbFN3TzBlWnRKekxEMFhIQmtOZnFNSTA?oc=5
 
-- 非正規公務員の全国電話相談 物価高背景に生活困窮の声 - NHKニュース
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTE8ydVdfTG4wWmkwem41S20xVVpYSDhJZ0g2cnRVMThnY2V3Q2hNTi0yTVh4UXNDMVpDc09DaGhJMXhKeUh6WlZjUFptR01pM3VRY0tGaVlXQWJtbXV5V2ZJ?oc=5
+- 塁くん、やっと言えたんだね 同性愛公表前、相談受けた元バレー選手・滝沢さん - 朝日新聞
+  https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JckhaMHNqWF9ZU1N6c2czUE5kV0pSMEF5eWk1N3lFbmhyVVYxZzRaMU1sZFpTbHd5ZnZLeHlpbXE0RFlkMHk2SXpUZkdLMFZJLUNSZWpia2QtZWpM?oc=5
 
 - 大沢ひなげし食堂 おしるこ味わい悩み相談 地域の高齢者が集い交流 - タウンニュース
   https://news.google.com/rss/articles/CBMiZEFVX3lxTE10MUFQY0hCWWwxVHNfRkRnandGOHFLS3M4OV9XWHFmNHJpdTNScmMtcldRQlNkWTJldGdjcG1RWGpwYTNrV2kzMm9nUFFLVWcxMUhxaGd4NTdON2lQam1GUVFoMy0?oc=5
 
-- 安心して住める街に 同じ介護の悩み解決のため - JCP TOKYO
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EQ1o0MjRRUmNCTG4xMmhBbzhEazlaNW5zU0lyUFpOX3BxdzliNXdacmI0STRaMVY3N1NzNXZINmUza2J1cUNaeDE2elIwZkJWR3pYZQ?oc=5
+- 金融庁相談室の受付件数、スパム投稿で押し上げ 投資詐欺情報は減少 - Tokyo Brief
+  https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ0QwMi1aMk1PdVdTbFVBRDQxc2RuWEpGczhJVTVZRTRlNXJuN1lyMFY5M1ZxTGFjUnZ0TXZ3UWpHR2J3ZUk5NlVKZUgxVnBJZWlTdW9rSXlyQ1Y3SThTVHFZTjlUNnYyX1JGOVdnTFk0aFZvd1hsNEx1VjJLRlloRy10Rk1DVDFfTWZLWGlkSQ?oc=5
 
-- 5.4億円の行政相談システム AI活用1時間で作成できたと問題提起 - テレ朝NEWS
-  https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZdjkwWFZCNWRNVEVrc0g1ai14OFNrTEFJbFJSYklnQXdUVjVVT2hBU2I4S2V1UTVNOGtVSkVWWlBXZS11aHhEbms5TmRQNkxLQWYwcVRzLXhkcnF3ck5pT1JZRmtUNklvWVpKSFhyQThtOE0?oc=5
+- SNS設計サロン、専門家3人に相談できる交流会「SNS×投資 年末忘年カフェ会」を12月12日に熊本市で開催 - valuepress
+  https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLXzNPMklxS1dhS09yUnAwOEx6dDdyTzZGT3cwaFFnd2g5U3dWVE9DYkRoSlQ0WGlWVHF4R2FFcGxDbm9nRTJYaGp6M0ZTWVpHcC1XN3VvZ0haUnM?oc=5
 
-- 保健と福祉の総合相談窓口 さーくる - 船橋市公式ホームページ
-  https://news.google.com/rss/articles/CBMickFVX3lxTE9iS0dXYWtaTG02LUtBTE5ZUTJCc2VSd01veDNvUlVNSTBuVDlzaFdCR25rc09CQTkwZGFoMkI0bl94ZjRlS0ZiVzFvS2lySmFIT0hrVXF3Sld2V25NNVkteUpBckxrdW84dFhmdlVkYm9oUQ?oc=5
+- 男性の育休取得「収入不安」なくす AIを活用、専門家の相談窓口も - 日本経済新聞
+  https://news.google.com/rss/articles/CBMibEFVX3lxTE5YWWJlTnJ4QzRMMEtWcE1vNzhKZHBHZjZLTEMyNFZkcFpVeGJrVDc5bXppMEE0NUpNbWdiYlc3YjZnMFZ2V3R0TzJYeWJuQ2RKVUUwMGMzb3E0M2c1RUoyTU9wWUZVOGJVdU51ZQ?oc=5
 
-- 移住相談の件数、長野が2年連続トップ 特色ある教育環境にも関心 [長野県] - 朝日新聞
-  https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3WFA0THR5QkRuZUVMRzVMRWg4ZERiUkhxVzRDVFlhWjhUbEFfbjF5X3F6S0JmQjI4cU94bEVNWFd5cFlOU0NuMHZWdVpxdUU2emU1QWd1VnY5VXlnakNNTG5ETDg2M0k?oc=5
+- 「外出時」に「困った」ときの「救世主」！ ファミマ「コンビニエンスウェア」秋冬新作の注目は「フリース」に後付け「パーカー」。キャンパスノートも新デザインに（GoodsPress Web） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1CX0QxNVBpY2ZZWG41ZFV3TjFzM1FHdmxOZG9wRFY5WHkzaXA1NHB0eUM0WEVQQmhIQmRMaExycXhlN3VFcFlZOVJCazZtM3o4eDJvRm96MzFENlFxRHJDVEw2OFNKc0FPMXBSQUp5QWlUcnhpazkxcVoyNlRiQWs?oc=5
 
-- 【全労連速報】NHKニュースで紹介 - 全国労働組合総連合（全労連）
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTE83Yy1nME93a29yUG5NeUdvWlRxMmh2SGoteW1EUWptdDloN2xvQno4dVBKd2QzWjllNkR0Vm90NkFvWU9McnpVS2FjWXdOdDNMazdJaw?oc=5
+- 「12.6非正規公務員労働相談ホットライン」のお電話が繋がらない方へのお知らせ - 全国労働組合総連合（全労連）
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RVWtQNnNUbFBscjlQZm5iSHF0ZTBTc0hpQ0RRNWVwLU1kNTVuQ3B1d0oxdzhFM3JkT1JudUEyaHVRUFl5QWs3X0VERGtzai1JeFFuNg?oc=5
 
-- ヤンキース、アラエス獲得で内野の起用法に悩み？ スタントンらの居場所にも影響か 「解決策は...」 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE1zVG9pajdTc0hmOU9yNnZFNXF5MWI5bUEtT2Q5SGtJX2R2c2IyRGFYOGQxNEM1ckdUSGRIQUhDR2pzMkZwaWNJTl9hRUlTakhyb09Td0x0YTVoSFVNNW95WnhUa1NpNk02eHl6R2l2WFM4X3FYRDlTcTRHRVNuVWc?oc=5
+- 空き家活用へ講演、相談 富岡 避難区域の所有者対象に - 47NEWS
+  https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QYmxMNTZtcW5tYmZRUlNiZlpmS0ZRZlpMNnlVcGwxSmM4dW9POHBDZUplSEdnWVBsLTRtUmRtWFhEMkxmRm05N2pFZw?oc=5
 
-- 【全労連速報】開始と同時にコール 非正規公務員ホットライン - 全国労働組合総連合（全労連）
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTE82d2p3S3ZVYmxUU1VkT3VRVmhiOVBTYm9jb1lsY1V1WjJaLXVjalZDZzB5MDVQbXJrQThZaHdYeG05N19ZS2JvS2VYb1NydWZWOWpQOQ?oc=5
-
-- ヒカル、元妻ノアの「離婚後モテなくなった」悩みに猛ツッコミ「初めからモテてなかったやろ！」（スポニチアネックス） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE1iR2Z5T0ZTV3E3a3RlR2o1TTR5S3UyQy1HQl92ZlExb2tvZGFTRlBpU3lpLXlGVnlGWHRsYU9aTHlabmVmd3NTX2dzSWVHeTJ2eE9UMlNNZlZINlAweVpOZEFZV0pCMXFsU01aZmZtckVQamhMaGFmLWpOc2hsMFU?oc=5
-
-- パックン「相談できないのか」くわばたりえ「相談する人まずおらん」線路突き落とし事件めぐる議論にSNSでも賛否両論 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE13dDJoaThha2NMSWVxWllTbi1FZWNPRW1iQS1nNmRka251enhrVFhMWmNWMklqQkhpQ0I4Tm44Y0lOT1RScWphRDlIcG10clJzd2RvSFFJMERFX09zZm5raWhtelpFVG1xZjR2Z2pzaFlVbTNhN1VZMkVpVXduYk0?oc=5
+- 空き家活用へ講演、相談 富岡 避難区域の所有者対象に - 福島民報デジタル
+  https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xY04tU3MxWHFRbm82aVNXUmJqSHNZOG5vdENuWmZrS0s1LXF2b2tMcHktVFBneW9DX3NSNXg0VGVhTkJGMnZkOHRzZ3hEd2c?oc=5
 
