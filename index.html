@@ -3,56 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>雪の相談</title>
+    <title>困った時の相談室</title>
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f0f8ff;
-            color: #333;
-            text-align: center;
-            padding: 20px;
-        }
-        .container {
-            max-width: 600px;
-            margin: auto;
-            background-color: #e6f7ff;
-            padding: 20px;
-            border-radius: 8px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-        }
-        button {
-            background-color: #007bff;
-            color: white;
-            border: none;
-            padding: 10px 15px;
-            border-radius: 5px;
-            cursor: pointer;
-        }
-        button:hover {
-            background-color: #0056b3;
-        }
+        body { font-family: Arial, sans-serif; background-color: #e0f7fa; color: #006064; }
+        header { text-align: center; padding: 20px; }
+        main { max-width: 600px; margin: auto; padding: 20px; }
+        footer { text-align: center; margin-top: 20px; font-size: 0.9em; color: #004d40; }
+        .suggestion { margin-top: 15px; padding: 10px; border-left: 5px solid #007BFF; }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>雪の相談システム</h1>
-        <p>以下にご相談内容を入力してください。</p>
-        <textarea id="concern" rows="4" placeholder="お困りごとを記入..." style="width: 100%; border-radius: 5px; padding: 10px;"></textarea>
-        <br>
-        <button onclick="submitConcern()">送信</button>
-        <p id="response" style="margin-top: 20px;"></p>
-    </div>
+    <header>
+        <h1>困った時の相談室</h1>
+    </header>
+    <main>
+        <p>困りごとを入力してください:</p>
+        <textarea id="problemInput" rows="4" style="width: 100%;"></textarea>
+        <button onclick="submitProblem()">相談する</button>
+        <div id="suggestionOutput"></div>
+    </main>
     <footer>
-        <p>#KGNINJA AutoApp</p>
+        <p>#KGNINJA</p>
     </footer>
     <script>
-        function submitConcern() {
-            const concern = document.getElementById(concern).value;
-            if(concern.trim() === ) {
-                document.getElementById(response).innerText = 相談内容を入力してください。;
+        function submitProblem() {
+            const input = document.getElementById('problemInput').value;
+            const outputDiv = document.getElementById('suggestionOutput');
+            if (input) {
+                outputDiv.innerHTML = '<div class="suggestion">あなたの困りごとは: <strong>' + input + '</strong></div>';
             } else {
-                document.getElementById(response).innerText = ご相談内容を受け付けました。ありがとうございます。;
-                document.getElementById(concern).value = ;
+                outputDiv.innerHTML = '<div class="suggestion">何も入力されていません。</div>';
             }
         }
     </script>
