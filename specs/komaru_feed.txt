@@ -1,62 +1,62 @@
-=== こまる相談 ニュースフィード (2026-12-09 22:55) ===
+=== こまる相談 ニュースフィード (2026-12-10 10:57) ===
+
+- 電話で相談できるセキュリティ対策相談窓口を開設、無償のセキュリティ アセスメントも提供 - Microsoft Source
+  https://news.google.com/rss/articles/CBMilAFBVV95cUxOWU5rY2dvUzVvVm5sRi1GazBMMDF4VFhKSS1Hb0dVM0xPUW5JT1JCS0dVdWRzemt4ZGJLeHY2WkV0VUppLWV2SVZiY0lGR0pUSERHZ2lEbWs0WXd1RnQxam1iWlpBTkh4NHUtLWtXc19YTTRyRmRSNkVSMHo5S1ZXY1N5MzZQcXFJTXJscDUxZEtWNURr?oc=5
+
+- 計画相談支援・障害児相談支援システム更新に係る 情報提供依頼（RFI）の実施 - 十日町市
+  https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2JmcHJ6TUI0bGs0MFJHY01NVXFUbnU1TU9Yd1BYV0VKUHRBVGVfaEhzWDdJb0tZWDVqcW5RSG4tbV9vWkQ2b3ZxMVJMM2xzZ2tsN3F0V0l1djF5QTBKbWVYRXNJcjRubEg1ZFB4QkdTblRXMjRIdFVsbmNBU0xNZnlVeXRhVUxOZlNoX2RuWQ?oc=5
+
+- 日本マイクロソフト、法人向けのセキュリティ対策相談窓口を開設--無償のセキュリティアセスメントを提供 - ZDNET Japan
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTE02Q1FHM2Foa3pFbzZlT0RwUUNkblczd05Rd1Z6Zi1CcUQtUU9ORkRsbWV6NXNJQnE5cFdBRlpQOF9kVldCbUREanBDZmswTXJrV3JZ?oc=5
+
+- 「こども性暴力防止法」に関する弁護士への相談支援を開始します - 共同通信PRワイヤー
+  https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EX29jUTJlX2FCR1lDMVRvX01VM0E3UHJvZjB2MlB2YndtY2JhYS1kT0xBWDlMTEtmYy1STWhRSlZITmdGTVRSZEE4NVk4Vl9TUTVrN2pQbjdsWmM?oc=5
 
 - 多言語による外国人のための相談会について - 門真市
   https://news.google.com/rss/articles/CBMijAFBVV95cUxON1RUd0YtSlU0RG5mVWpZeEhpcC1sV2VWMHFUc1NTNzJSbEMyU0JGd09fYzBxY0xXWV81bjZtMGUteTRGcjVIaHFIV25Na2lnTU5QNVEwbEFsMFJQaVhORFhMMGVxYVBxNVhpcDh5THhSclowNVpqSTRJck4td1NCMGM4OGZXR29FUHRLRA?oc=5
 
-- メタバースで気軽に就労相談 栃木県が「職業人材カレッジ」サイト内で公開、16日から - 下野新聞社
-  https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GNkY2X2MydHFWYjBjWVlZRWdGVWVYSVNTZzJuR3ZZOUdfZUpLeDY3SlFKWm05dlBBbU1xZUxteWJabWlqOVBYNGVTaWdlbnhGVHdlOE5EZ191cjQ?oc=5
+- 児童相談所の仕事を大学生がVR使って疑似体験 香川（2026年12月10日掲載）｜RNC NEWS NNN - 日テレNEWS NNN
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxQVGZnMWZ2NEdoYmlNV0pFRVZFdV9RS3hrc2k1ZUVXNWRrV1FqdG1ZbDJMMmxqZmNVdFlqRlVvV2lPZ0pkcHN6T2I1VWVHSEthclNKQkRDWGtEbG16eEFxTjdTVG9PbVI0Vk5yRDltMjhKbm41bldRMTh6ZkNUYnBEWUtIY1Jjdjg?oc=5
 
-- 第三ブロックで無料不動産相談会を開催。午後から相談者が続々、急遽ブースを増設 - 東京都宅建協会
-  https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZZWE5Z0ZrS0pxQXp6SlBNRHNSaXN1TVJuNmtFRkxBeUdhRWNiMXhzZUFicUZfYTU0eXZtdVpjZ00wMkE1WENrb19oMDFlcHU1MUZDOHpNWEZqbVRtcUE?oc=5
+- 【平野早矢香直伝】卓球のお悩み解決！最後の1本で勝つ考え方【中級者必見】を公開 - ニッタク
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xVWR2SkhUdjJCTE5wX0NzcHgyU2dvY1VwOGhPNS1xNklmM0lzeTYtQ2JTYjItbVNnUDVRN1c4N0dkN01YYnB0eVRxLXh3QVNFT2xPMVFTckMwY3J1MGd2dTBwcw?oc=5
 
-- 明治大が「学部長や学科長によるハラスメント」相談をはねつけたと教員が申し立て 文科省に是正指導求める - 東京新聞
-  https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HREtQOERnNnBSOFpvXzU4Nzlid3UybHFZMW5KbXJQZWVNNVh5czdLLVNWTTJCVEZwMjA0Wk9hRkNESnlNZTFQTjRHZXUyY2dYNnRv?oc=5
+- 大学生が児童相談所の仕事を体験 事例を基に制作したVRコンテンツを使用 香川 - KSBニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE54YXN6Yk9uekl1TVZYdVc5WGhVZHVuZkRMWWJBd0tCcV94ZHRsOWJYejA0Umx3UUJDaHZkQVNiQUF0MFBWeEZNOG5vUndFVWFy?oc=5
+
+- 化粧品相談、前年同期比5割増 東京都、健康食品も約3割増加 - ウェルネスデイリーニュース
+  https://news.google.com/rss/articles/CBMi1AJBVV95cUxPX1o4cXpOdC0yd21PNkpsMDV0Z0Eyd0twXzhsb2xRMjFJSG5ZWFQ0NFFTZ1RHSE9rSW1Vc3dEbnUwXzdNNml0LWR6QmRwQkE1UWtGV182QWhNQW9Uc1dnSVl2R1RUd3ExYkxzNmVwOHpQRHhpel9kSjN3SF9sOE5GLVJTNVZhdUgzUEdyWFJfQ2dHSDQ1ekdCMDE4akxJSzBYaUhMemxRUjFWS1BZbVhWbVBVZ0RjLUZTWldkZEpXRDkzX0lnSi1VMEdyTkZTMVFpemdqSEpDTWhhV2JaV0N5MW9QZ1JZVTVITWdUN2ZZRVI0NFlDVGJ2TkltbENXTTVlNEg4emxUM2dybl9HUlNVWUx6aFBYMDJRU3lubTlGcHZYVkNvaGhpc0t3SGxQRDBlVHdYWW9KbE56LUwzdURQak9USVdqRHczeDVtaHpFVVA0VWFy?oc=5
+
+- 【教員採用】大阪市、学校・幼稚園の講師募集…登録・相談会12/19 - リセマム
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TNG0xbzdlUUhKSGpDaTMzSWVTSGdSOE9vczY3b1VsMVRGU3FPanAzZk9xazR0a2dYbG45WFVDUzVIa09hU3Q0U1N5b0huUFQ5Rmp0SWptWEZxbTNSX1lGcDZvaDlEUQ?oc=5
+
+- 【湯河原町】毎月10日・20日に心配ごと行政相談室を開設、無料で相談受付 - 湘南人
+  https://news.google.com/rss/articles/CBMiekFVX3lxTE05ZF9aSDBhZlJDV1NDdW9DWWhnTjg5bldyMGgwTU4xWlFsUUMzUzc3SlhBSlRhaTNZdmxaaEdxalpBNmRnTlVwS09URGNNblB3SUlnQkRXQkdfMUJreWtkOFJJMnBBOERTZFVQdjVWMlZSb0xNUUtMRlF3?oc=5
+
+- 困りごとありませんか？”おたまる”無料相談会 - 小樽ジャーナル
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YUHlmZHV6S01jUEdkQ0pHVktaVkwyVjZXNGJOU180dk1oYnlZYWRxM2FZdG01czZ6VjhvZFI2RTBGQ2otOGlnV0xKWXVqTWlpcjQ4aDVmaWRWTVpZOE1n?oc=5
+
+- 【期間限定】メンバーシップをはじめたいひとへ！note運営に直接相談できる無料メンバーシップを開設しました｜note公式 - note
+  https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2cEdkNE1yODFWVjc1YU5uNzJDamhFZ0tOSEFYVWVnLUYxMWducXdiZkxkcHFjZ3VvazdYNkxlZk1ya1lfREZSdWFldHROdw?oc=5
 
 - 海外結婚相談室 男と女の基準値を確かめて - 週刊NY生活
   https://news.google.com/rss/articles/CBMiakFVX3lxTE9NdGZkejBmb19wSUdwaUY3M09lRFExQXBsZ1hIT1JFU1I5Q3JDZ2lHV3RVT2lHb3hydzY0SFd1dTNtektBU0E1WlFJZGtwOUpFcTdzWmRvcllJRTNCOUdNemdBc044clV3Nnc?oc=5
 
-- 企業向けに介護相談窓口 三井住友海上とケアラー対策／あかり保証 - ニッキンONLINE
-  https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Yb2hnN1BXYXRvRFFmaTVrS25YS3VxaW1JdVNQYTdLcXd6MkxCNk5UY3JlVGhieUJ6NklRRmxYQUJ1V3ZadjZlS1E1MnFxRlB1Y3o0d1RR?oc=5
+- 移住相談「にゃんこ太郎ＡＩ」に聞いてみよう、方言交えた＜投げ返し＞回答で対話深掘り…２４時間対応で若者にアプローチ - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTFB0eXloYUdnRFRFeVFrb1ladHNlMFhOVDJjWVQ2d1B3eHpWYmVtN0pyQkM4c296c1RHQ1pFMEtlbVF0MnJGTGlIZUJCU2NxVHhJQkJQYnFOT3M0aXc0NmpHbzlVZ05ObFVrUUtDMEpZbHhnNFlNSjNBejhNTWhHTXM?oc=5
 
-- 不正アクセスによる個人情報の漏えい等に関する相談窓口をお知らせします - 加東市
-  https://news.google.com/rss/articles/CBMimgFBVV95cUxPaFFtRzlhX1NRajRXTWpYTDFoUVFlOGdqRUlOMnRlZjZQYTlDTTRhNVh1ejZCUzZKV01kNm94ZVVXeU96UWZ0ZjllcThkZ0NyY3UwamNyWFMwZUpqLUs1R2hJOG5DalhWSkJsMUNVaVFFMU1XQ3lrWDluRU0xN3lJenZrSEdJZ1YwanR2Zk9yMThzd3hreC1yaDZB?oc=5
+- 【教員採用】大阪市、学校・幼稚園の講師募集…登録・相談会12/19 1枚目の写真・画像 - リセマム
+  https://news.google.com/rss/articles/CBMic0FVX3lxTE5weVJ5NDdra0M0Uy15X0V2YjZIdzZJSGlfUjVRUFMxV0h4SENPQ0Z4c2l6QklIZXluUHNIVDFVR3pfNmNTSkZ6WG9XU2tpZHFFM1g5YVk5WVB3TG9wVW90bmlrbkxWczZ3d0phbWIyd3JOajQ?oc=5
 
-- 連合の労働相談ホットライン「どんなことでも相談して」全国一斉9日午後6時まで - KAB 熊本朝日放送
-  https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LMnY4N1luLW9aY2VVeXhRaEtJODZ4NmhWVGY1azNQQ3NyVEFpdHRGLUtidGpFTkZLbFdUWXpGTGs4UEU2SFJ4MnAxT2d5ZFBTQzdjY2hn?oc=5
+- ビッグシーザー抹消理由は「オーナーと相談した結果」京阪杯回避と同日の出来事も大きな問題なし（日刊スポーツ） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE5RY3J0QVR0WFNFcDFmZG5aaC12ak8yWHNFbFNCSjVCZW9WQzJJT0JQZUVfMFhjSDBBQ3VIQ1cwYWtwLVJWRFc1WDhqOXZHYVVUSnhmZFVWZDMyT3JPX0dDYVhFd3BobTZnRnhMb3pIMHhvQ2d4bHI3bGh2MjRVU1E?oc=5
 
-- ＡＩＧ損保／健康相談体制を充実／多言語窓口にベトナム語追加 - 日刊建設工業新聞
-  https://news.google.com/rss/articles/CBMiR0FVX3lxTE1hcXFSaV83dnhTLVprTG5DVmptU0hCenpELWNLZG1BN0RDS3lBb3k3d3JyZ2JCdHdVaklFMVJVaVRjZncxY0lr?oc=5
+- 「友人と連絡がとれない」警察に相談し発覚 妻を殴りけがをさせた疑いで宿泊施設経営の韓国籍の男（67）を逮捕 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTFBXblhETHFlRFBpRTFFdHNqVlhYcFF2OXVlVV91NUNFdjU0QUNoMDdnLVhLa2dMaVR0cm10NG5taG5RZXVVcGp6WFNWalRlNjN1STU4SFUzR3dwa3hDNC1pVDZnU3ZvelJhRWNpb3hyRUtGbkJlRmhJX3lRNFlqR1U?oc=5
 
-- ふるさとハローワーク(茅野市地域職業相談室)をご利用ください - 茅野市
-  https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jMHhsTVR0ZWZMR2VJd3RyS0RNQmluSXVWelRhQlhMVUVaS0Z2VjgwRkRpNHRGaVlMbU5XcUhzS3FpQjhrUEZCTHE1VW82Q0RWc0c3T3J2UXFjMEpjTklKZlBJdw?oc=5
+- 和田明日香 人気食材を巡る“お悩み”に鋭い一言「みんな飽きているのに、食べ続けようとしている」（スポニチアネックス） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1ua01mZk4xOHZpVmhia3pXUkdYdGtyUEpCT0NoTmtPdnk2OTNMcHJNY0lWYTlTV0ZieXY3UW9TTmxPTm1VY1dpVVVEN2VieW41TVdDdm1NWThUZllVLWZXYlRNT0c1WDZOcVh5UEltVEFKVmtXRUxESnpDZGd1MU0?oc=5
 
-- 年末の資金繰り相談窓口を設置 佐賀東信用組合 中小企業や個人事業主、個人も対象 | 経済 | 佐賀県のニュース - 佐賀新聞
-  https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NWHFNQUhKT2tSbGhEbmhYb0V1MVBPY2hfOE5NdXhKN0NYYVlTRzhHZVhBYmNGU1NlN1ZjNG9JVXJSQ3Q1VnNIeXkwZFo2WW9Ga2FEWEtB?oc=5
-
-- 働く人が抱える不安や悩みを無料相談『労働相談ホットライン』12月9日まで全国一斉で開設【高知】（RKC高知放送） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE1ONlY0dHJLVk1abjZINXBwTDNIQy1Eem5nQ2ZJWVQzeWxPNmxoeWVKWnY3VGdOb0p3NU4tSU52Vmxvc3RDTm50c0JaY3AtNlpTQVpzaTllSTNfN1FzakpWNHphdE5paEw1VGQ1UXFtUTQ0OEJ2RkZfYVI1ZnRfV2c?oc=5
-
-- 福岡県消費生活センター ホームページ - 福岡県庁ホームページ
-  https://news.google.com/rss/articles/CBMia0FVX3lxTE5Jclk3RHlaRkdJRWlKZ0ZQWkpCQ2lJSW80R1VqV1NSUUdOUVJFMFE0TFVtb0ZHaGdhUDhmYmkwbnpNT0p4cVpIOTg4YnpBUmJmZlZxVUdOdE44ckRIYldGNG9LSWxlTlRLcEYw?oc=5
-
-- 【12月18日】労働相談 - 所沢市
-  https://news.google.com/rss/articles/CBMikAFBVV95cUxOUFBHTmRaM3VKdzJaUXdma2JmUEtoQ1FUcEZoUzJkSVdhRl9zWF9oWlJ0UVZpUGg2cjd1VG93c3VLeTNKaE9zUUpNTFlHRlpzWC1sWmhCU0hUYVJNT2owbHFsSk9ZLUItRmJaS3BXWDJkNjVibGRFUWl5Njc1UmQ1OXVRWTBCRm10cUZFUmFqNmY?oc=5
-
-- 職場の悩みに答える労働相談ホットライン 連合が８日と９日に開設 - khb東日本放送
-  https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZZFJfcm1CenFCS2ctT1RXVXFlY3dQQXZOVzhCX3doWmhUajAxdE4wbFd0OGxONWNicGthVjhieE9PRExlM21XSmp1SDdQUlk?oc=5
-
-- 警察の相談窓口などのご案内 - 広島県公式ホームページ
-  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9raUJXSHJ6TkZFaHRsWDNhVzhKSnN6SVphcDQ3MDZxUXBWY2dMYWNDY25tTHprRTBETHlyeURwaEpEbDJMb1pxVkhkZFNnQnlKVUlzNHZrb0Fsa2hQbHJSY05OWmZaMXc?oc=5
-
-- 北国銀、AIオペレーターが電話応対 個人向けIB相談窓口で - ニッキンONLINE
-  https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BMmcxUXMzckxhN1V4eTRPNVRCQTFnWU1BazRKampPd3FPQklmblpWYnc1ZnViSjNpV0VKZjk1UWRCZ0VwSUxjZ1NEbzhJT2NiU0g2dnJ3?oc=5
-
-- 【国民生活センター】生命保険の相談は2025年度4232件、3年度続けて4000件台。多いのは説明不足・告知・解約返戻金 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE0xOGtRMFpZMVBOaE5wNy1LSzFZaGkzSnlUWlZUck91N3hHNTNFX2pURmF1a242U2pxS2pHdXg0V1h6NEZOM2ZoVS1iaGJkTjFMSFlEWjNEZTlXd1E3V01jSXp6ZmtGci0wX3g2N3lKcUIyZ1dZN2xDREh4QzJhaTg?oc=5
-
-- 子どもの食事、親7割が悩み 完食より「おいしく食べる」重視 ダノンジャパン調査（食品新聞） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTFA1SXZ0RFFzNXAwX0hBdl9oenBLckJ6YnRRc0NuQjZKb2lfYlJlS1NOX2oxdTRmTjNicjR4N2MwTU92WjFkRjViRERjNDY0QmR3MnVsZjB2Z2dJWWhSdVZ5TWw4bGJEWm1wWklmQnowRnhaalVzbHItb2JZWXFTeDA?oc=5
-
-- 性的指向や性自認「SOGI」の悩み相談を 富山県弁護士会（朝日新聞） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE44Q3B6OEczVXJBd2pSTnVlWXpMNVVOYkY2N2dKc1lRSmlGSVh6Y1YwV3N0RlJ3OHhPdG0zbEo0cGNfYktSR0FCbmdhd1p1RGh3eng2UU1ZTC1VNG1xeC1SVU8yVmpFVXN1ME5ZZDF5WXFYU1h5TEVqODR4OUpsRU0?oc=5
+- 「友人と連絡がとれない」警察に相談し発覚 妻を殴りけがをさせた疑いで宿泊施設経営の韓国籍の男（67）を逮捕 - TBS NEWS DIG
+  https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oZHhSYmRlSHFGRkhwZFNxZ2c5dkdWdW5VNXhVUGtNaVM2VzhWRnpkOFU2VE9vUzR3QjM0WHBPaDBpZTdITS1pcWhoUW12SVZwT1pyNWFtOW96Zw?oc=5
 
