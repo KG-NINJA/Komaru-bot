@@ -1,7 +1,4 @@
-=== こまる相談 ニュースフィード (2026-12-22 16:19) ===
-
-- こころのサポートしが（LINE相談）の相談対応時間を拡充します！ - 滋賀県
-  https://news.google.com/rss/articles/CBMiakFVX3lxTE40YVRZVVREUGplSXVYS1pkRlRiaFliX3VUamp0NmZoZ0pqcy1vSXdmbE1RelhBb1VkNEJLR0NpNWwzenBOQUZPMzFlRFAyc2gyNDNfWllpanVTUmZZUVNVR0NpWl9Vb0l0dUE?oc=5
+=== こまる相談 ニュースフィード (2026-12-22 21:44) ===
 
 - 令和8年度「ちば移住相談会2027」の開催について - 千葉県公式ホームページ
   https://news.google.com/rss/articles/CBMifEFVX3lxTFBYenVSblU1SWRVTVNKcE5QLUFQY2QwSkJFRkQyNDlkdHAwZC1xcGdOWkluWGE1RHh3UjZMcnhjbHc0dmFrb1dzWU5HelhUejZqZW9uT3I0ZDExR2Y4WDJDekprU3gtY0w5U0djZGltRHcwbUo2dDZzYzRaQnI?oc=5
@@ -9,23 +6,29 @@
 - 福山市子育て等の相談における有人チャット対応業務について - 福山市ホームページ
   https://news.google.com/rss/articles/CBMickFVX3lxTFBwbmhoblJTOXJVcG9BNHJWYm9IRTg4MU5xSTVfRlhpVzIyVFpkREF3Z3dHWjYyMnc3eDJ4M21zUXJJNUZyZkdDQVhCZnlxVGVGSDdvTUZsc3hxOTdkcWtzT21SX3djTmc4bnlWMnhyLTc5UQ?oc=5
 
+- こころのサポートしが（LINE相談）の相談対応時間を拡充します！ - 滋賀県
+  https://news.google.com/rss/articles/CBMiakFVX3lxTE40YVRZVVREUGplSXVYS1pkRlRiaFliX3VUamp0NmZoZ0pqcy1vSXdmbE1RelhBb1VkNEJLR0NpNWwzenBOQUZPMzFlRFAyc2gyNDNfWllpanVTUmZZUVNVR0NpWl9Vb0l0dUE?oc=5
+
 - 船橋市児童相談所を開設しました｜船橋市公式ホームページ - 船橋市公式ホームページ
   https://news.google.com/rss/articles/CBMickFVX3lxTE1wYm9yS2JnSTRYUlpidDI2ZkNZU2Q0amszUk0td05ta1o2Umx1Vm5sVWNuNDFHNm9RSFJmYkp5ZGdWVk1Td1NEd2pXQW50RFljOEZJTXVpZ25vWXhsQjdCZVRLZExjX0s5UTV2U1ZFWjlqUQ?oc=5
 
-- 加藤諦三さんの『テレフォン人生相談』への想いを伝える追悼特別番組を放送 - ニッポン放送 NEWS ONLINE
-  https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lQUQ0MlJVeWJkekR1LWw5N0JkREtaRU04SEQtbTcyekdZTXo4VXhDTjBXakQ4eFU4eTljMzFIdDhvSGlSZW1UaUxfR3A?oc=5
+- 相談相手に身近な大人よりAIを選ぶ子供たち 問われる大人の価値観（Hanasone） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE9iVDZiWWxZSE02VENTYzctZ1JiRDVjNlNJSW5qVzJTaEFVbXVrSndMcGU0dV9ocjN5Y2hObWNkQ1BGdm5neHhMNmRwOXRram82VDFXTnFwTWxzTURNY1EtTFFJbDhfRXNGXzVqMi1NcHZTaGVrLUU0dS1SdHFfQWM?oc=5
+
+- 子ども食堂、年末年始こそ 冬休み・相談窓口休止…ぬくもり届ける - 朝日新聞
+  https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tRFQ2SUNvalhQbUJZU0JlMnRza0xTU1lYYldpajJvQmNoc1BBWW5MdDZJU0ZGbWdoRzBCTVhRdnJrajhZQWtpc084Tkw1eGw1b3hTdGNMRmlTMThk?oc=5
 
 - 「認定エッセンシャルサービス制度」の事前相談・申請受付を開始します - 経済産業省
   https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EUmZhdGhLc2t1N1pIT0FYbGY3aklZYXlzQUc1MGR1SHhyWDB4Ui11TmM1X2lGTVRYeDVpLWR1czZjWFVTUkRYNDdHUmtDMWJfTnVVNGJsMHdmS0NoTUlfRVd5Zw?oc=5
 
-- 詳細説明編：第7回 CRAに対応したい！ ステップアップ編：セキュリティ：デジタル：日立 - Hitachi Global
-  https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU3RwdlVrYmZlSXlocHpfUFRuMlpaNVVaQmdpQkJsbzJoZVFEejNMNDRlM1hjeDhlVkJzdnpnb09TNUpBQ2dHVkRNelgyQm94aVlLQkItcWhEMmxfeVRxYVNaTksxaU5yQWxjYnpmNEhwVDNQaW1hQlRUTERTR2tTLXpSZUkwU1VYc3ZDS0pKbDR2aGVXbEwzVXo4ekkxTGtCZVItZjVZTV9xR3M?oc=5
+- 人身取引 ネット相談窓口…性的搾取など 入管庁、外国人向け - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HR1dsRXQ5RnBEeENna2V0OGJOY2ZPOVpMdkZ1WUJCRTA3aG5XbnVlODNyU2ZRTV9rUEhGaWN5RGlvRWhYWG4tcTdUNjBOampIOU9vNjV1Ql9vWTRCNjM5ZlBVTDROUQ?oc=5
 
 - 福岡県消費生活センター ホームページ - 福岡県庁ホームページ
   https://news.google.com/rss/articles/CBMia0FVX3lxTE5Jclk3RHlaRkdJRWlKZ0ZQWkpCQ2lJSW80R1VqV1NSUUdOUVJFMFE0TFVtb0ZHaGdhUDhmYmkwbnpNT0p4cVpIOTg4YnpBUmJmZlZxVUdOdE44ckRIYldGNG9LSWxlTlRLcEYw?oc=5
 
-- 池袋に寝具店「nishikawa shop」 「ねむりの相談所」設置も（みんなの経済新聞ネットワーク） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE1oWVpWeXNMTFJ6SkFpUTJXOEkwTmNNUFlkV0x0X1JjT0ROcnV4U2toQm82dmx2M0RfTm1yOEhLYlRlWGd6WUJ1MGd2RXhJcGlCczZLQm1nN25aUVVjUVQ3em93S3lNR05TT1owaVFoMmRveVJhenlQRWJIU093d0k?oc=5
+- 加藤諦三さんの『テレフォン人生相談』への想いを伝える追悼特別番組を放送 - ニッポン放送 NEWS ONLINE
+  https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lQUQ0MlJVeWJkekR1LWw5N0JkREtaRU04SEQtbTcyekdZTXo4VXhDTjBXakQ4eFU4eTljMzFIdDhvSGlSZW1UaUxfR3A?oc=5
 
 - 生活にお困りの方向けの相談会について - 堺市
   https://news.google.com/rss/articles/CBMickFVX3lxTE14NFJDUTBUSG84WGdSUFphVVlxeGRDRVlnTFQ4UEZ0LU5IWUg5RHJ3clQ0dlJ1ZHplbzhsaWI0dGxSU3dudUhWcHlwRlRlcGlrV1RURDhieGtaSUlpM3czeGxFUGJBamFySGZmQ242Slc2UQ?oc=5
@@ -33,30 +36,27 @@
 - 保健所等におけるHIV・性感染症検査・相談について - 埼玉県
   https://news.google.com/rss/articles/CBMiakFVX3lxTE1SajZCWVJ4b1NYbklLbHlVU3hYMVRQZlVoaVhfc2ZUX1ZiVXVRcFVjbV9fTjg1MmtvYVlQRDhjRkdOZXRUbXRGWjlta08xSG5JVlNiMmxMX1duT2s0R3dfVmNhRTRZTzE2SFE?oc=5
 
-- 生成AIが児童相談所へ連絡促した例も 児童虐待の相談、岩手県内で後絶たず スマホ利用巡り親子衝突、暴力 - 岩手日報
-  https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YZlVFbk1EakZIQzdHNzZEUlFJTnRUbEJ0UmNyeWJaVU5LMGlydUx6b0UxSG8zVHF2NU5xZ2l5TTk1X0lXcFVWZEFERU1RVXgwM0pLZFFjN2VwVGFoYlBtWjJB?oc=5
+- 〝持ち帰り〟開発など支援 オカビズ、減税相談窓口を開設 - 中部経済新聞
+  https://news.google.com/rss/articles/CBMic0FVX3lxTE1YY0RHa2xucy1lRTNYVGRZczU2ck51TDZxWWotaFBmd0J2WnVaQ0tVcVMtcGZPcEFmZ0NubHVaeVFEck1YSVhsRC1VYTVJX243RUJ5Q2E3c3BPUFRRZkxZYktaekNXN2ltN2F5TVZIeHAtM0U?oc=5
 
-- ハラスメント相談窓口の設置に企業規模で格差 50人未満では約7割が未設置 - Forbes JAPAN
-  https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kZUtoQXQtOS1TTy1WMkVOZEg2UVFJMDZiWHA4cHVUcW9FRF9Ca3lpMkVra3BobGN1QjRnaU9JWG5EY0t4RE5TSTNqeWdwSHlwMy1oWnBvbkVXUQ?oc=5
-
-- 節税に強い税理士の探し方。乗り換えで節税の相談を求めていた21社のうち15社は年商5,000万円以上。税理士コンシェルジュ調べ - PR TIMES
-  https://news.google.com/rss/articles/CBMia0FVX3lxTE9YX0xPT2YyS21NYUZ1c2UzZEpZNThEUjJsN1dBeENYazNmLXQyUWFGb21TN2VqNm02cWtSR1QxSW5RXzl2NnQxb3h4TTZDb2liQ2N1NE50T3BqWlJwQTBKNWdLUjQxY0tuZXlV?oc=5
-
-- 「子の体験格差縮める」品川区長 男性も悩みを相談しやすい社会に - 日本経済新聞
-  https://news.google.com/rss/articles/CBMijAFBVV95cUxOMjdNbC1RbmlsN19wZmRXNDdWNDR5aFVUM1ZBYWFNdDZfb09vTW5WRzNJSGFzSGhkZXVXOGExZGRFd3VINUlIY0xxNHR6aUpRWmRIM0M2WmJDOUdPZEtwSTBnSDFhaWxoRVNXcHpFWUcwZFlubzdtV3BTd01wNFNVcFFxd2NOdWxNdUVBdQ?oc=5
-
-- 〈人生相談〉50代で合格、タレント挑戦は無謀？ 回答・堀潤さん（ジャーナリスト） - 東京新聞
-  https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjNy1TMnBTNmlIcGQwTmdYeDBxbW1sWTdWa1laOGRnbnhSMkd1bnFUNExPQWxHTzRLZDYtVGVrdEFuZE9MWWpjMk1GVDFsTXpjbGRJ?oc=5
+- 詳細説明編：第7回 CRAに対応したい！ ステップアップ編：セキュリティ：デジタル：日立 - Hitachi Global
+  https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU3RwdlVrYmZlSXlocHpfUFRuMlpaNVVaQmdpQkJsbzJoZVFEejNMNDRlM1hjeDhlVkJzdnpnb09TNUpBQ2dHVkRNelgyQm94aVlLQkItcWhEMmxfeVRxYVNaTksxaU5yQWxjYnpmNEhwVDNQaW1hQlRUTERTR2tTLXpSZUkwU1VYc3ZDS0pKbDR2aGVXbEwzVXo4ekkxTGtCZVItZjVZTV9xR3M?oc=5
 
 - 【遠隔相談】市役所本庁に行かなくても相談や申請ができます - 枚方市
   https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NTE1rZWU2OGp1NGctM2tlLTFHbTV6TG1SVWg5c0pPbm1TR1ZaXzhFYS1nQTJ0Q1NlU2UxWl9HUEtDMURwdTNhU3BrR0E1dWxpb1BWRWhGd3hvaC1mcUZZ?oc=5
 
-- 【空き家相談は年間1,000件超】三条市の官民連携事業が国土交通大臣表彰、相談体制を市内全域に拡充へ - にいがた経済新聞
-  https://news.google.com/rss/articles/CBMiREFVX3lxTE1oNW9ubmJqZlJPTWx4ZTFmV2VHYzNXaHV5enNRMVotWFZaZXQ2dGt5RDczV3E2NzRaSEI4U1JaaWE4TXQ1?oc=5
-
 - 保健と福祉の総合相談窓口 さーくる - 船橋市公式ホームページ
   https://news.google.com/rss/articles/CBMickFVX3lxTE9iS0dXYWtaTG02LUtBTE5ZUTJCc2VSd01veDNvUlVNSTBuVDlzaFdCR25rc09CQTkwZGFoMkI0bl94ZjRlS0ZiVzFvS2lySmFIT0hrVXF3Sld2V25NNVkteUpBckxrdW84dFhmdlVkYm9oUQ?oc=5
 
+- 明大「パワハラ相談」記録を民事裁判に無断利用 守秘義務違反か（毎日新聞） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE4yWmZaTnlILVlxTzVRdUE5eENDd1ZzLW1zUHkwWVdHSWZ5eFJIQ1hTOXJ5cE1kWThyNlA4eTN1SDM3NDV2bldJLWt6b0EzVGw2UkRNZ01NemlYRDh6V3R3WS0tT1lzczlvRzBXbzQzZjRWMmQ5clVETHpwbmpTQ3c?oc=5
+
 - ゆうちゃみが2026年を振り返る＆お悩み相談も！特別番組『ゆうちゃみのラジちゃみ2026！』 - ニッポン放送 NEWS ONLINE
   https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LZGhEV192d0c5TmxrNUNyU1J1azBJUE5HQTBMZ2pNYjdKUnZreS1FZGxJcUc5dlZYN28yUzYzeVNzR1hRZHBkeXA1b1E?oc=5
+
+- 「認定エッセンシャルサービス制度」の事前相談・申請受付を開始します - 経済産業省北海道経済産業局
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4YVUyWlU5b2pGUmtpZ3lNTGtDdEhjaEowblpnMk1oOGg1ZXNGSk9iT19VY1djdWNxRDZZZ05kS1J1ZFR3N0dYTDZnSlozSlFDVUJWbFFYQmhaSFhpcjhscA?oc=5
+
+- 池袋に寝具店「nishikawa shop」 「ねむりの相談所」設置も（みんなの経済新聞ネットワーク） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1oWVpWeXNMTFJ6SkFpUTJXOEkwTmNNUFlkV0x0X1JjT0ROcnV4U2toQm82dmx2M0RfTm1yOEhLYlRlWGd6WUJ1MGd2RXhJcGlCczZLQm1nN25aUVVjUVQ3em93S3lNR05TT1owaVFoMmRveVJhenlQRWJIU093d0k?oc=5
 
